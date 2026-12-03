@@ -1,0 +1,99 @@
+{
+  "fd001_sensor_trend_spearman_vs_cycle": {
+    "sensor_11": 0.81,
+    "sensor_12": -0.784,
+    "sensor_4": 0.774,
+    "sensor_7": -0.752,
+    "sensor_15": 0.711,
+    "sensor_20": -0.703,
+    "sensor_21": -0.702,
+    "sensor_13": 0.68,
+    "sensor_8": 0.675,
+    "sensor_17": 0.662,
+    "sensor_2": 0.661,
+    "sensor_3": 0.629,
+    "sensor_9": 0.418,
+    "sensor_14": 0.257,
+    "sensor_6": NaN
+  },
+  "fd001_sensor_spearman_vs_RUL": {
+    "sensor_2": -0.629,
+    "sensor_3": -0.606,
+    "sensor_4": -0.702,
+    "sensor_6": -0.128,
+    "sensor_7": 0.679,
+    "sensor_8": -0.574,
+    "sensor_9": -0.322,
+    "sensor_11": -0.718,
+    "sensor_12": 0.693,
+    "sensor_13": -0.573,
+    "sensor_14": -0.202,
+    "sensor_15": -0.666,
+    "sensor_17": -0.629,
+    "sensor_20": 0.653,
+    "sensor_21": 0.657
+  },
+  "fd001_outliers_iqr": {
+    "sensor_2": 128,
+    "sensor_3": 165,
+    "sensor_4": 120,
+    "sensor_6": 406,
+    "sensor_7": 110,
+    "sensor_8": 320,
+    "sensor_9": 1686,
+    "sensor_11": 167,
+    "sensor_12": 146,
+    "sensor_13": 161,
+    "sensor_14": 1543,
+    "sensor_15": 120,
+    "sensor_17": 81,
+    "sensor_20": 117,
+    "sensor_21": 136
+  },
+  "fd001_weak_trend_sensors(|rho|<0.3)": [
+    "sensor_14"
+  ],
+  "fd001_top6_trend_sensors": [
+    "sensor_11",
+    "sensor_12",
+    "sensor_4",
+    "sensor_7",
+    "sensor_15",
+    "sensor_20"
+  ],
+  "fd001_rul": {
+    "mean_uncapped": 107.81,
+    "mean_capped": 86.83,
+    "share_rows_at_cap_125": 0.394,
+    "max_uncapped": 361.0
+  },
+  "induction_outliers_iqr": {
+    "DC_Bus_Voltage": 15,
+    "Frequency": 0,
+    "High_Resolution_Output_Current": 52,
+    "Output_Current": 44,
+    "Output_Voltage": 9,
+    "Speed": 0,
+    "Temperature": 0,
+    "Load_Index": 121,
+    "Power": 18,
+    "Thermal_Load": 133,
+    "RUL_hours": 0
+  },
+  "induction_rul": {
+    "share_zero": 0.151,
+    "share_monotone_steps": 0.737
+  },
+  "induction_corr_intra_traj_with_RUL": {
+    "DC_Bus_Voltage": 0.746,
+    "Frequency": 0.903,
+    "High_Resolution_Output_Current": -0.488,
+    "Output_Current": -0.501,
+    "Output_Voltage": 0.807,
+    "Speed": 0.948,
+    "Temperature": -0.932,
+    "Load_Index": -0.635,
+    "Power": -0.436,
+    "Thermal_Load": -0.799
+  }
+}

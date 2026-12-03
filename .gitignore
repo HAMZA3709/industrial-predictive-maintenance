@@ -1,0 +1,37 @@
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Streamlit - fichiers secrets
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Tests et cache
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Base de données locale
+data/app.db
+
+# Checkpoints des modèles
+models/checkpoints/
+
+# Logs générés
+reports/generated/*.log
+
+# Fichiers système et IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+

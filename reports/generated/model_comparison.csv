@@ -1,0 +1,3 @@
+Modèle,MAE (vs plafonnée),RMSE (vs plafonnée),R² (vs plafonnée),MAE (vs réelle),RMSE (vs réelle),R² (vs réelle),Fit final (s),Prédiction (ms/ligne)
+Random Forest,12.778,18.644,0.801,25.174,34.594,0.636,12.35,0.023
+LSTM,7.357,11.222,0.928,19.689,29.522,0.735,288.8,0.461

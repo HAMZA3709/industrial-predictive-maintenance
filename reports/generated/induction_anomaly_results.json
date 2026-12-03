@@ -1,0 +1,126 @@
+{
+  "induction_rul": {
+    "RF (capteurs)": {
+      "val": {
+        "MAE": 1051.4159652185206,
+        "RMSE": 1506.459683594614,
+        "R2": 0.9516034848093742,
+        "NASA_score": 5.853781690490757e+215,
+        "n": 1840
+      },
+      "test": {
+        "MAE": 1050.4179127522823,
+        "RMSE": 1504.94895317656,
+        "R2": 0.9467616828816651,
+        "NASA_score": 7.36778439249203e+250,
+        "n": 1840
+      }
+    },
+    "RF (step seul = position temporelle inf\u00e9r\u00e9e)": {
+      "val": {
+        "MAE": 793.8736132594238,
+        "RMSE": 1181.153868487076,
+        "R2": 0.9702482841360387,
+        "NASA_score": 1.5260004184368912e+148,
+        "n": 1840
+      },
+      "test": {
+        "MAE": 758.0322830129301,
+        "RMSE": 1094.3898915483962,
+        "R2": 0.97184698405034,
+        "NASA_score": 5.167297963305066e+155,
+        "n": 1840
+      }
+    },
+    "Baseline moyenne": {
+      "val": {
+        "MAE": 6129.401239877575,
+        "RMSE": 6852.718113261299,
+        "R2": -0.0014396889730894369,
+        "NASA_score": Infinity,
+        "n": 1840
+      },
+      "test": {
+        "MAE": 5823.360594943949,
+        "RMSE": 6522.744130977882,
+        "R2": -9.548307120255117e-05,
+        "NASA_score": Infinity,
+        "n": 1840
+      }
+    },
+    "label_noise_rmse_vs_rolling15": 100.72291758236592,
+    "feature_importance": {
+      "Speed": 0.392,
+      "Temperature": 0.3,
+      "Frequency": 0.193,
+      "Thermal_Load": 0.067,
+      "Output_Voltage": 0.028,
+      "DC_Bus_Voltage": 0.012,
+      "High_Resolution_Output_Current": 0.003,
+      "Output_Current": 0.003,
+      "Load_Index": 0.003
+    }
+  },
+  "anomaly_fd001": {
+    "n_reference_rows": 6088,
+    "threshold": -0.03823808947621912,
+    "spearman_score_vs_RUL": 0.6897117476933825,
+    "anomaly_rate_test_overall": 0.28334509527170076,
+    "anomaly_share_by_RUL_bin": {
+      "(-1.0, 25.0]": 0.997,
+      "(25.0, 50.0]": 0.707,
+      "(50.0, 100.0]": 0.165,
+      "(100.0, 150.0]": 0.027,
+      "(150.0, 1000000000.0]": 0.009
+    },
+    "groups_with_sustained_alert": "15/15",
+    "lead_steps_before_end_median": 48.0,
+    "lead_steps_all": [
+      28,
+      62,
+      108,
+      58,
+      58,
+      30,
+      63,
+      37,
+      28,
+      53,
+      33,
+      48,
+      55,
+      38,
+      28
+    ]
+  },
+  "anomaly_induction": {
+    "n_reference_rows": 3060,
+    "threshold": -0.08454964405946021,
+    "spearman_score_vs_RUL": 0.8603077120294311,
+    "anomaly_rate_test_overall": 0.44782608695652176,
+    "anomaly_share_by_RUL_bin": {
+      "(-1.0, 500.0]": 0.997,
+      "(500.0, 2000.0]": 0.962,
+      "(2000.0, 6000.0]": 0.595,
+      "(6000.0, 12000.0]": 0.058,
+      "(12000.0, 1000000000.0]": 0.004
+    },
+    "groups_with_sustained_alert": "8/8",
+    "lead_steps_before_end_median": 102.0,
+    "lead_steps_all": [
+      104,
+      97,
+      109,
+      97,
+      101,
+      103,
+      89,
+      113
+    ]
+  },
+  "assumptions": {
+    "fd001_reference": "cycles avec RUL > 125 des moteurs d'entra\u00eenement (phase suppos\u00e9e saine)",
+    "induction_reference": "90 premiers pas (~40 %) des trajectoires d'entra\u00eenement (phase suppos\u00e9e saine)",
+    "no_ground_truth_anomaly_labels": true
+  }
+}

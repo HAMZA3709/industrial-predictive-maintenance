@@ -1,0 +1,42 @@
+{
+  "bootstrap_wilcoxon": {
+    "RMSE_RF_minus_LSTM_mean": 7.3408734806014015,
+    "CI95": [
+      3.5746662707648342,
+      10.887036289513855
+    ],
+    "ci_excludes_zero": true,
+    "engines_where_lstm_better_MAE": 13,
+    "n_engines": 15,
+    "wilcoxon_p": 0.00201416015625
+  },
+  "bias": {
+    "RF_mean_error": 3.941905195771014,
+    "LSTM_mean_error": 2.0570611824717715,
+    "RF_share_overestimate>20": 0.15702187720536345,
+    "LSTM_share_overestimate>20": 0.0779816513761468
+  },
+  "mae_by_rul_bin": {
+    "(-1, 25]": {
+      "RF": 6.029,
+      "LSTM": 1.819
+    },
+    "(25, 50]": {
+      "RF": 17.144,
+      "LSTM": 4.804
+    },
+    "(50, 75]": {
+      "RF": 24.133,
+      "LSTM": 12.277
+    },
+    "(75, 100]": {
+      "RF": 17.234,
+      "LSTM": 16.132
+    },
+    "(100, 125]": {
+      "RF": 9.037,
+      "LSTM": 5.827
+    }
+  },
+  "protocol_caveat": "RF: random search 10 iter x 4 plis ; LSTM: 5 configurations. Budgets de r\u00e9glage non \u00e9gaux. 15 moteurs de test."
+}

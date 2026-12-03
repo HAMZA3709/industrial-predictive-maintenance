@@ -1,0 +1,146 @@
+{
+  "selected_config": "C_capped125_rolling10",
+  "selection_rule": "min val RMSE vs capped RUL (predictions clipped at 125)",
+  "ablation_validation": {
+    "A_uncapped_raw": {
+      "val_vs_true_RUL": {
+        "MAE": 26.094890194024277,
+        "RMSE": 35.310169749511815,
+        "R2": 0.6917010879057296,
+        "NASA_score": 679088.430413016,
+        "n": 2889
+      },
+      "val_vs_capped_RUL(clip)": {
+        "MAE": 12.329194154283025,
+        "RMSE": 20.364123985243385,
+        "R2": 0.7629126278275631,
+        "NASA_score": 96109.64216525585,
+        "n": 2889
+      },
+      "n_features": 14,
+      "fit_s": 4.28
+    },
+    "B_capped125_raw": {
+      "val_vs_true_RUL": {
+        "MAE": 29.2808649448659,
+        "RMSE": 42.637052446361565,
+        "R2": 0.5504823704748526,
+        "NASA_score": 4384120.050991099,
+        "n": 2889
+      },
+      "val_vs_capped_RUL(clip)": {
+        "MAE": 13.106063975672413,
+        "RMSE": 17.526644507144315,
+        "R2": 0.8243797811993091,
+        "NASA_score": 26409.45587273793,
+        "n": 2889
+      },
+      "n_features": 14,
+      "fit_s": 4.26
+    },
+    "C_capped125_rolling10": {
+      "val_vs_true_RUL": {
+        "MAE": 28.741712442823136,
+        "RMSE": 42.09210253445522,
+        "R2": 0.5618996292164073,
+        "NASA_score": 4266761.352731129,
+        "n": 2889
+      },
+      "val_vs_capped_RUL(clip)": {
+        "MAE": 12.566911473629645,
+        "RMSE": 17.100276809236718,
+        "R2": 0.832820416438464,
+        "NASA_score": 24465.203622988374,
+        "n": 2889
+      },
+      "n_features": 42,
+      "fit_s": 14.69
+    }
+  },
+  "best_params": {
+    "n_estimators": 300,
+    "min_samples_split": 20,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "max_depth": 12
+  },
+  "cv_rmse_train_groupkfold": 19.004831749776827,
+  "tuning_time_s": 1030.2,
+  "final_fit_time_s": 12.35,
+  "predict_time_s_test": 0.0641,
+  "predict_ms_per_row": 0.0226,
+  "test_all_cycles": {
+    "vs_true_RUL": {
+      "MAE": 25.174035733685606,
+      "RMSE": 34.594045684475674,
+      "R2": 0.6361764798059133,
+      "NASA_score": 217620.38497079903,
+      "n": 2834
+    },
+    "vs_capped_RUL_clipped": {
+      "MAE": 12.777776030086452,
+      "RMSE": 18.644078356864323,
+      "R2": 0.8013710129883855,
+      "NASA_score": 48766.43745743491,
+      "n": 2834
+    }
+  },
+  "test_last_cycle_per_engine": {
+    "vs_true_RUL": {
+      "MAE": 2.9557327880501076,
+      "RMSE": 3.223591009296265,
+      "R2": null,
+      "NASA_score": 5.335457530707655,
+      "n": 15
+    },
+    "vs_capped_RUL_clipped": {
+      "MAE": 2.9557327880501076,
+      "RMSE": 3.223591009296265,
+      "R2": null,
+      "NASA_score": 5.335457530707655,
+      "n": 15
+    }
+  },
+  "validation_final_model": {
+    "vs_true_RUL": {
+      "MAE": 28.53751887891209,
+      "RMSE": 41.93303874368871,
+      "R2": 0.5652044884123553,
+      "NASA_score": 4389066.438516296,
+      "n": 2889
+    },
+    "vs_capped_RUL_clipped": {
+      "MAE": 12.362717909718596,
+      "RMSE": 16.67771359742553,
+      "R2": 0.8409806473990382,
+      "NASA_score": 23238.798804616687,
+      "n": 2889
+    }
+  },
+  "reference_untuned_uncapped_test": {
+    "vs_true_RUL": {
+      "MAE": 25.817568547527657,
+      "RMSE": 35.636738153637474,
+      "R2": 0.6139140883605029,
+      "NASA_score": 1511469.9902998847,
+      "n": 2834
+    },
+    "vs_capped_RUL_clipped": {
+      "MAE": 12.535561520210274,
+      "RMSE": 21.80099406079967,
+      "R2": 0.7284102458645398,
+      "NASA_score": 162077.18110443352,
+      "n": 2834
+    }
+  },
+  "n_test_engines": 15,
+  "n_test_rows": 2834,
+  "error_by_rul_bin_MAE": {
+    "(-1, 25]": 6.03,
+    "(25, 50]": 17.14,
+    "(50, 75]": 24.13,
+    "(75, 100]": 17.23,
+    "(100, 125]": 9.04
+  },
+  "note_last_cycle": "RUL r\u00e9elle = 0 au dernier cycle de chaque moteur (run-to-failure) : R2 ind\u00e9fini ; seule l'erreur absolue au moment de la panne est informative."
+}

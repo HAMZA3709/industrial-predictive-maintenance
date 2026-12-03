@@ -1,0 +1,75 @@
+{
+  "fd001": {
+    "shape": [
+      20631,
+      26
+    ],
+    "n_engines": 100,
+    "missing": 0,
+    "duplicates": 0,
+    "life_cycles": {
+      "count": 100.0,
+      "mean": 206.31,
+      "std": 46.3427492067573,
+      "min": 128.0,
+      "25%": 177.0,
+      "50%": 199.0,
+      "75%": 229.25,
+      "max": 362.0
+    },
+    "constant_columns": [
+      "op_setting_3",
+      "sensor_1",
+      "sensor_5",
+      "sensor_10",
+      "sensor_16",
+      "sensor_18",
+      "sensor_19"
+    ],
+    "informative_sensors": [
+      "sensor_2",
+      "sensor_3",
+      "sensor_4",
+      "sensor_6",
+      "sensor_7",
+      "sensor_8",
+      "sensor_9",
+      "sensor_11",
+      "sensor_12",
+      "sensor_13",
+      "sensor_14",
+      "sensor_15",
+      "sensor_17",
+      "sensor_20",
+      "sensor_21"
+    ],
+    "rul_label_in_file": false
+  },
+  "induction": {
+    "shape": [
+      11500,
+      13
+    ],
+    "missing": 0,
+    "duplicates": 0,
+    "rul_label_in_file": true,
+    "rul_zero_rows": 1732,
+    "inferred_trajectories": 50,
+    "trajectory_length_unique": [
+      230
+    ],
+    "corr_with_rul_global": {
+      "DC_Bus_Voltage": 0.734,
+      "Frequency": 0.89,
+      "High_Resolution_Output_Current": -0.481,
+      "Output_Current": -0.494,
+      "Output_Voltage": 0.794,
+      "Speed": 0.925,
+      "Temperature": -0.89,
+      "Load_Index": -0.625,
+      "Power": -0.431,
+      "Thermal_Load": -0.779
+    },
+    "power_equals_V_times_I_max_rel_err": 6.610182329492945e-16
+  }
+}

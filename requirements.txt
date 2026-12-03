@@ -1,0 +1,16 @@
+# Versions réellement utilisées pour produire les résultats (Python 3.12.3, CPU uniquement)
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+tensorflow-cpu==2.21.0
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+streamlit==1.67.0
+shap==0.54.1
+reportlab==5.0.1
+requests==2.34.2
+tabulate==0.10.0
+pytest==9.2.0

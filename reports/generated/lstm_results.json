@@ -1,0 +1,217 @@
+{
+  "selected": "w50_wide",
+  "config": {
+    "window": 50,
+    "units": [
+      128,
+      64
+    ],
+    "target": "RUL_capped",
+    "dropout": 0.2,
+    "target_scale": 125,
+    "epochs_run": 14,
+    "best_epoch": 6,
+    "train_time_s": 288.8,
+    "val_vs_true_RUL": {
+      "MAE": 24.0821044824169,
+      "RMSE": 38.715903153542214,
+      "R2": 0.6293609525309012,
+      "NASA_score": 4634544.976767306,
+      "n": 2889
+    },
+    "val_vs_capped_RUL(clip)": {
+      "MAE": 7.931078144155414,
+      "RMSE": 11.199355885620148,
+      "R2": 0.9282927530245757,
+      "NASA_score": 6689.974742132915,
+      "n": 2889
+    },
+    "final_train_loss": 0.01039304118603468,
+    "final_val_loss": 0.008036513812839985
+  },
+  "all_experiments": {
+    "w30_ref": {
+      "window": 30,
+      "units": [
+        64,
+        32
+      ],
+      "target": "RUL_capped",
+      "dropout": 0.2,
+      "target_scale": 125,
+      "epochs_run": 24,
+      "best_epoch": 16,
+      "train_time_s": 122.8,
+      "val_vs_true_RUL": {
+        "MAE": 26.908164794983936,
+        "RMSE": 41.57170292945843,
+        "R2": 0.5726654452508063,
+        "NASA_score": 6468290.386703928,
+        "n": 2889
+      },
+      "val_vs_capped_RUL(clip)": {
+        "MAE": 10.747684571684418,
+        "RMSE": 13.718486432635283,
+        "R2": 0.8924056777666785,
+        "NASA_score": 8069.862804277891,
+        "n": 2889
+      },
+      "final_train_loss": 0.012130294926464558,
+      "final_val_loss": 0.012048480100929737
+    },
+    "w40_ref": {
+      "window": 40,
+      "units": [
+        64,
+        32
+      ],
+      "target": "RUL_capped",
+      "dropout": 0.2,
+      "target_scale": 125,
+      "epochs_run": 19,
+      "best_epoch": 11,
+      "train_time_s": 104.9,
+      "val_vs_true_RUL": {
+        "MAE": 26.185654803764947,
+        "RMSE": 41.26920167820202,
+        "R2": 0.5788619157942001,
+        "NASA_score": 6795887.025674739,
+        "n": 2889
+      },
+      "val_vs_capped_RUL(clip)": {
+        "MAE": 10.012872536977133,
+        "RMSE": 12.521798228508283,
+        "R2": 0.9103582428649681,
+        "NASA_score": 6179.105920064953,
+        "n": 2889
+      },
+      "final_train_loss": 0.010756786912679672,
+      "final_val_loss": 0.010035023093223572
+    },
+    "w50_ref": {
+      "window": 50,
+      "units": [
+        64,
+        32
+      ],
+      "target": "RUL_capped",
+      "dropout": 0.2,
+      "target_scale": 125,
+      "epochs_run": 19,
+      "best_epoch": 11,
+      "train_time_s": 183.5,
+      "val_vs_true_RUL": {
+        "MAE": 25.74676239719004,
+        "RMSE": 40.930889336720114,
+        "R2": 0.5857383377892618,
+        "NASA_score": 6473916.088488836,
+        "n": 2889
+      },
+      "val_vs_capped_RUL(clip)": {
+        "MAE": 9.571509540756708,
+        "RMSE": 12.100225527931999,
+        "R2": 0.916292593234111,
+        "NASA_score": 6191.9323665858365,
+        "n": 2889
+      },
+      "final_train_loss": 0.009257126599550247,
+      "final_val_loss": 0.009370628744363785
+    },
+    "w50_wide": {
+      "window": 50,
+      "units": [
+        128,
+        64
+      ],
+      "target": "RUL_capped",
+      "dropout": 0.2,
+      "target_scale": 125,
+      "epochs_run": 14,
+      "best_epoch": 6,
+      "train_time_s": 288.8,
+      "val_vs_true_RUL": {
+        "MAE": 24.0821044824169,
+        "RMSE": 38.715903153542214,
+        "R2": 0.6293609525309012,
+        "NASA_score": 4634544.976767306,
+        "n": 2889
+      },
+      "val_vs_capped_RUL(clip)": {
+        "MAE": 7.931078144155414,
+        "RMSE": 11.199355885620148,
+        "R2": 0.9282927530245757,
+        "NASA_score": 6689.974742132915,
+        "n": 2889
+      },
+      "final_train_loss": 0.01039304118603468,
+      "final_val_loss": 0.008036513812839985
+    },
+    "w50_uncapped": {
+      "window": 50,
+      "units": [
+        64,
+        32
+      ],
+      "target": "RUL",
+      "dropout": 0.2,
+      "target_scale": 361.0,
+      "epochs_run": 12,
+      "best_epoch": 4,
+      "train_time_s": 114.6,
+      "val_vs_true_RUL": {
+        "MAE": 19.93194967829137,
+        "RMSE": 26.9556826337933,
+        "R2": 0.8203310414369324,
+        "NASA_score": 124020.17164309438,
+        "n": 2889
+      },
+      "val_vs_capped_RUL(clip)": {
+        "MAE": 8.531727789460518,
+        "RMSE": 13.706526828341067,
+        "R2": 0.8925931947530164,
+        "NASA_score": 10885.884466380397,
+        "n": 2889
+      },
+      "final_train_loss": 0.009888730943202972,
+      "final_val_loss": 0.0055755311623215675
+    }
+  },
+  "seed": 42,
+  "predict_time_s_test": 1.3054,
+  "predict_ms_per_row": 0.4606,
+  "test_all_cycles": {
+    "vs_true_RUL": {
+      "MAE": 19.688888765559987,
+      "RMSE": 29.521976445011667,
+      "R2": 0.7350408504440041,
+      "NASA_score": 125195.67842803233,
+      "n": 2834
+    },
+    "vs_capped_RUL_clipped": {
+      "MAE": 7.3569124706008,
+      "RMSE": 11.222128257296966,
+      "R2": 0.928036671142587,
+      "NASA_score": 6425.518479210624,
+      "n": 2834
+    }
+  },
+  "test_last_cycle_per_engine": {
+    "vs_true_RUL": {
+      "MAE": 1.1782801260550817,
+      "RMSE": 1.3708301412197457,
+      "R2": NaN,
+      "NASA_score": 1.4575377575151904,
+      "n": 15
+    },
+    "vs_capped_RUL_clipped": {
+      "MAE": 0.028904434045155844,
+      "RMSE": 0.11194639168843927,
+      "R2": NaN,
+      "NASA_score": 0.04431028281779459,
+      "n": 15
+    }
+  },
+  "n_test_engines": 15,
+  "n_test_rows": 2834,
+  "note_padding": "les cycles < window sont compl\u00e9t\u00e9s par r\u00e9p\u00e9tition de la 1re mesure"
+}
