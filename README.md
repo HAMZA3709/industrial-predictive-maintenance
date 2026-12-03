@@ -43,7 +43,7 @@ Les noms physiques des capteurs FD001 (T24, T30…) viennent de la documentation
 
 Figures : `reports/figures/` (comparaison, erreurs, apprentissage LSTM, importances, anomalies).
 
-## 5. Limites (à lire)
+## 5. Limites 
 1. Un seul découpage, **15 moteurs de test** : incertitude réelle même si l'écart est significatif ; pas de benchmark NASA officiel (métriques non comparables à la littérature ; le score NASA agrégé sur toutes les lignes n'est pas le score PHM08).
 2. **Budgets de réglage inégaux** (RF : 10 itérations × 4 plis ; LSTM : 5 configurations).
 3. À fenêtre de test égale, **les erreurs sont asymétriques** : le RF surestime la RUL (prédiction tardive, plus risquée) dans 15,7 % des cas de plus de 20 cycles, le LSTM dans 7,8 %.
